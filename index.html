@@ -57,9 +57,13 @@ header h1 i{width:12px;height:12px;background:var(--coral);box-shadow:0 0 0 3px 
 .card::before{top:-5px;left:-5px}.card::after{bottom:-5px;right:-5px;display:none}
 .tag{align-self:flex-start;font-size:9px;background:var(--acc);border:3px solid #000;padding:6px 8px 5px}
 .tag.d{background:var(--mint)}
-.lines{flex:1;display:flex;flex-direction:column;justify-content:center;gap:22px}
-.lines p{margin:0;font-size:clamp(26px,min(9.5vw,5.6dvh),48px);line-height:1.02;text-wrap:balance}
-.lines p+p{padding-top:22px;border-top:4px dashed var(--line)}
+.lines{flex:1;display:flex;flex-direction:column;justify-content:center;gap:16px}
+.lines p{margin:0;text-wrap:balance}
+.vs{display:flex;flex-direction:column;gap:10px}
+.vs p{font-size:clamp(22px,min(7.6vw,4.3dvh),40px);line-height:1.02}
+.mn{display:flex;flex-direction:column;gap:6px;padding-top:16px;border-top:4px dashed var(--line)}
+.mn p{font-size:clamp(18px,min(5.4vw,3dvh),28px);line-height:1.05;color:#5c5888}
+
 .foot{display:flex;justify-content:space-between;align-items:flex-end}
 .jbtn{font-family:"Press Start 2P",monospace;font-size:15px;color:var(--ink);background:none;border:0;border-bottom:3px dashed #8a87b0;padding:8px 2px 4px;min-height:44px;cursor:pointer}
 .fl{display:flex;align-items:flex-end;gap:16px}
@@ -89,8 +93,8 @@ button:focus-visible,.track:focus-visible{outline:3px solid var(--acc);outline-o
 .grid button.d{background:#d9f8ea}.grid button.cur{background:var(--acc)}
 .sbox .close{margin-top:14px;height:50px;border:3px solid #000;background:var(--coral);font-size:10px;cursor:pointer;box-shadow:4px 4px 0 #000;font-family:"Press Start 2P",monospace}
 @media(max-width:420px){header h1{font-size:11px}.cw{display:none}}
-@media(min-width:700px){.lines p{font-size:52px}}
-@media(max-height:620px){.lines p{font-size:clamp(26px,7vw,36px)}nav button{height:48px}header{padding-top:10px}}
+@media(min-width:700px){.vs p{font-size:44px}.mn p{font-size:30px}}
+@media(max-height:620px){.vs p{font-size:clamp(20px,6.4vw,28px)}.mn p{font-size:clamp(16px,4.6vw,20px)}nav button{height:48px}header{padding-top:10px}}
 @media(prefers-reduced-motion:reduce){.bar i{transition:none}}
 
 /* tracker view */
@@ -328,12 +332,13 @@ const D=[
 ["","Tulsidas sada Hari chera","Keejai Nath hriday mahan dera"],
 ["Closing doha","Pavan tanay sankat haran, mangal murati roop","Ram Lakhan Sita sahit, hriday basahu sur bhoop"]
 ];
+const M=[["With the dust of my Guru's lotus feet, I clean the mirror of my mind", "and sing Rama's pure glory, which gives the four fruits of life"], ["Knowing I have little wisdom, I remember Hanuman, Son of the Wind", "Give me strength, wisdom and knowledge; take away my troubles and faults"], ["Victory to Hanuman, ocean of wisdom and virtue", "Victory to the monkey lord, who lights up the three worlds"], ["You are Rama's messenger, home of matchless strength", "known as Anjani's son and Son of the Wind"], ["Great hero, brave and strong as a thunderbolt", "you remove bad thoughts and stay with good sense"], ["Your golden body shines in fine clothes", "with earrings and curly hair"], ["A thunderbolt and a flag shine in your hands", "a sacred thread of munja grass on your shoulder"], ["Born of Shiva, son of Kesari", "your power and glory are praised by the whole world"], ["You are learned, good and very wise", "always eager to do Rama's work"], ["You love to hear the Lord's story", "Rama, Lakshman and Sita live in your heart"], ["Taking a tiny form, you appeared before Sita", "taking a fearsome form, you burned Lanka"], ["Taking a giant form, you destroyed the demons", "and finished Rama's tasks"], ["You brought the life-giving herb and saved Lakshman", "Rama hugged you with joy"], ["Rama praised you greatly", "\"You are as dear to me as my brother Bharata\""], ["\"May a thousand mouths sing your glory,\"", "said the Lord, and held you close"], ["Sanaka and the sages, Brahma and the great saints", "Narada, Saraswati and the serpent king"], ["Yama, Kubera and the guardians of every direction", "even poets and scholars cannot fully tell your glory"], ["You did a great kindness to Sugriva", "you brought him to Rama and gave him back his throne"], ["Vibhishana followed your advice", "and became king of Lanka, as the world knows"], ["The sun, thousands of miles away,", "you swallowed, thinking it a sweet fruit"], ["With the Lord's ring in your mouth", "you leapt across the ocean, no wonder at all"], ["Every hard task in the world", "becomes easy by your grace"], ["You guard Rama's door", "no one enters without your permission"], ["All joy comes to those who take shelter in you", "with you as protector, there is nothing to fear"], ["Only you can hold back your own power", "the three worlds shake at your roar"], ["Ghosts and evil spirits do not come near", "when your great name is spoken"], ["Illness ends and all pain goes away", "by always chanting brave Hanuman's name"], ["Hanuman frees from trouble", "all who remember him in thought, deed and word"], ["Rama, the ascetic, is king above all", "and you carried out all his work"], ["Whoever comes to you with any wish", "receives life's endless reward"], ["Your glory shines through all four ages", "your light is known across the world"], ["You protect saints and good people", "you destroy demons and are dear to Rama"], ["You can give the eight powers and nine treasures", "a boon given to you by Mother Sita"], ["You hold the essence of devotion to Rama", "may you always stay Rama's servant"], ["Through devotion to you, one reaches Rama", "and forgets the sorrows of many lifetimes"], ["At the end, one goes to Rama's home", "and wherever born, is known as God's devotee"], ["No need to think of any other god", "serving Hanuman brings every happiness"], ["Troubles end and all pain goes away", "for whoever remembers mighty, brave Hanuman"], ["Victory, victory, victory to Lord Hanuman", "bless me as my Guru would"], ["Whoever recites this a hundred times", "is freed from bonds and finds great joy"], ["Whoever reads this Hanuman Chalisa", "will succeed; Shiva is the witness"], ["Tulsidas is forever God's servant", "Lord, please make your home in my heart"], ["Son of the Wind, remover of troubles, form of blessing", "king of gods, live in my heart with Rama, Lakshman and Sita"]];
 let ch=0;
-const cards=D.map(([t,a,b])=>{const isD=!!t;const label=isD?t:"Chaupai "+(++ch);return{label,isD,a,b}});
+const cards=D.map(([t,a,b],i)=>{const isD=!!t;const label=isD?t:"Chaupai "+(++ch);return{label,isD,a,b,ma:M[i][0],mb:M[i][1]}});
 const N=cards.length,$=id=>document.getElementById(id);
 const track=$("track"),fill=$("fill"),prev=$("prev"),next=$("next");
 const pad=n=>String(n).padStart(2,"0");
-track.innerHTML=cards.map((c,i)=>`<section class="slide" role="group" aria-roledescription="card" aria-label="${i+1} of ${N}"><div class="card"><div class="chead"><span class="tag px${c.isD?" d":""}">${c.label.toUpperCase()}</span><span class="ava" role="img" aria-label="Pixel Hanuman flying"></span></div><div class="lines"><p>${c.a}</p><p>${c.b}</p></div><div class="foot"><div class="fl"><button class="jbtn" aria-label="Card ${i+1} of ${N}. Jump to a card">${pad(i+1)}<small>/${N}</small></button><button class="creset" aria-label="Reset to first card">RESET</button></div><div class="dots"><i></i><i></i><i></i></div></div></div></section>`).join("");
+track.innerHTML=cards.map((c,i)=>`<section class="slide" role="group" aria-roledescription="card" aria-label="${i+1} of ${N}"><div class="card"><div class="chead"><span class="tag px${c.isD?" d":""}">${c.label.toUpperCase()}</span><span class="ava" role="img" aria-label="Pixel Hanuman flying"></span></div><div class="lines"><div class="vs"><p>${c.a}</p><p>${c.b}</p></div><div class="mn" lang="en"><p>${c.ma}</p><p>${c.mb}</p></div></div><div class="foot"><div class="fl"><button class="jbtn" aria-label="Card ${i+1} of ${N}. Jump to a card">${pad(i+1)}<small>/${N}</small></button><button class="creset" aria-label="Reset to first card">RESET</button></div><div class="dots"><i></i><i></i><i></i></div></div></div></section>`).join("");
 let cur=0,lock=0;
 function show(i){watch(i);const sl=track.children;sl[cur]?.classList.remove("cur");sl[i]?.classList.add("cur");cur=i;const pr=i/(N-1);fill.style.width=(pr*100)+"%";$("thumb").style.left=`clamp(7px,${pr*100}%,calc(100% - 7px))`;$("barw").setAttribute("aria-valuenow",i+1);prev.disabled=i===0;next.disabled=i===N-1;try{localStorage.setItem("chalisa-card-v2",i)}catch(e){}}
 function go(i,smooth=true){i=Math.max(0,Math.min(N-1,i));clearTimeout(lock);lock=setTimeout(()=>lock=0,600);
